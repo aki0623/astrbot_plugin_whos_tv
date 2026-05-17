@@ -1,0 +1,10 @@
+name: astrbot_plugin_whos_tv
+display_name: whos.tv 截图搜片
+desc: 上传截图到 whos.tv 识别影片，并把匹配结果返回到聊天。
+short_desc: whos.tv 截图搜片
+author: aki
+version: 1.0.0
+repo: "https://github.com/aki0623/astrbot_plugin_whos_tv"
+astrbot_version: ">=4.16.0"
+support_platforms:
+  - aiocqhttp

@@ -1,0 +1,69 @@
+{
+  "base_url": {
+    "description": "whos.tv 基础地址",
+    "type": "string",
+    "default": "https://whos.tv"
+  },
+  "whos_cookie": {
+    "description": "whos.tv 登录 Cookie",
+    "type": "text",
+    "hint": "如果上传返回 401/403、登录页或积分不足，请在浏览器登录 whos.tv 后复制 Cookie 填到这里。不要公开分享。",
+    "obvious_hint": true,
+    "default": ""
+  },
+  "max_results": {
+    "description": "返回匹配结果数量",
+    "type": "int",
+    "default": 1
+  },
+  "include_thumbnail_url": {
+    "description": "在文本中附带匹配帧缩略图链接",
+    "type": "bool",
+    "default": false
+  },
+  "include_result_url": {
+    "description": "在返回文本中附带 whos.tv 结果页链接",
+    "type": "bool",
+    "default": false
+  },
+  "include_video_url": {
+    "description": "在返回文本中附带每条影片链接",
+    "type": "bool",
+    "default": false
+  },
+  "include_title": {
+    "description": "在番号下面附带影片标题",
+    "type": "bool",
+    "default": true
+  },
+  "title_max_length": {
+    "description": "单条结果标题最大长度",
+    "type": "int",
+    "default": 120
+  },
+  "request_timeout": {
+    "description": "请求超时秒数",
+    "type": "float",
+    "default": 45.0
+  },
+  "poll_max_wait": {
+    "description": "上传后等待 whos.tv 完成识别的最长秒数",
+    "type": "float",
+    "default": 90.0
+  },
+  "poll_interval": {
+    "description": "等待识别时重新检查结果页的间隔秒数",
+    "type": "float",
+    "default": 3.0
+  },
+  "test_result_url": {
+    "description": "解析测试用结果页",
+    "type": "string",
+    "default": "https://whos.tv/search-img/69e52402b9b06"
+  },
+  "user_agent": {
+    "description": "请求 User-Agent",
+    "type": "string",
+    "default": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+  }
+}
